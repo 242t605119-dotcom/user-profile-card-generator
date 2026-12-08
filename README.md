@@ -1,2 +1,2 @@
 # user-profile-card-generator
-Aspiring Full Stack Developer with an interest in HTML, CSS, JavaScript, Python and Java. Passionate about building creative web projects and learning new technologies.
+A simple User Profile Card Generator built using HTML, CSS, JavaScript, and Python Flask. Users can submit their name, bio, and image URL to generate a styled profile card with server-side validation.
